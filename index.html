@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens Interativa da China</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="galeria">
+        <h1>China</h1>
+        <h2>Galeria de Imagens Interativa</h2>
+        <div class="slider">
+            <div class="slides">
+                <img src="img/china.jpeg" alt="Paisagem 0">
+                <img src="img/templo.jpeg" alt="Paisagem 1">
+                <img src="img/shaoling.jpeg" alt="Paisagem 2">
+                <img src="img/ponte.jpeg" alt="Paisagem 3">
+                <img src="img/muralha.jpeg" alt="Paisagem 4">
+                <img src="img/exercito.jpeg" alt="Paisagem 5">
+            </div>
+            <button class="seta esquerda">⬅️</button>
+            <button class="seta direita">➡️</button>
+        </div>
+        <div class="navegacao">
+            <button class="b0" onclick="mudarSlide(0)">Bandeira</button>
+            <button class="b1" onclick="mudarSlide(1)">Templo</button>
+            <button class="b2" onclick="mudarSlide(2)">Shaoling</button>
+            <button class="b3" onclick="mudarSlide(3)">Ponte</button>
+            <button class="b4" onclick="mudarSlide(4)">Muralha</button>
+            <button class="b5" onclick="mudarSlide(5)">Exército de terracota</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

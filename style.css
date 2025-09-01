@@ -1,0 +1,110 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.galeria {
+    background: rgb(41, 38, 56);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    color: white;
+}
+
+.galeria h2 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.slides {
+    display: flex;
+    transition: 0.5s ease;
+}
+
+.slides img {
+    width: 100%;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.navegacao {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.navegacao button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navegacao button:hover {
+    transform: scale(1.1);
+}
+
+.seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.esquerda {
+    left: 10px;
+}
+
+.direita {
+    right: 10px;
+}
+
+
+.b0 {
+    background-color: red;
+}
+
+.b1 {
+    background-color: blue;
+}
+
+.b2 {
+    background-color: orange;
+}
+
+.b3 {
+    background-color: green;
+}
+
+.b4 {
+    background-color: brown;
+}
+
+.b5 {
+    background-color: darkblue;
+}
